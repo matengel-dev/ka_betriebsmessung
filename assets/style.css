@@ -1,0 +1,1791 @@
+/* assets/style.css */
+:root {
+    --bg-color: #f7f7f7;
+    --card-bg: #ffffff;
+    --primary: #1f6feb;
+    --border: #e1e4e8;
+    --text: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 0;
+}
+
+.header h1 {
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.kachel {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.kachel h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--card-bg);
+    border-top: 1px solid var(--border);
+    padding: 1rem 0;
+    margin-top: 2rem;
+    text-align: center;
+    color: #666;
+}
+/* Erweiterungen für style.css */
+
+/* Formulare */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: var(--primary);
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn:hover {
+    background-color: #0d5bc2;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+    background-color: #545b62;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+/* Tabellen */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+.data-table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+.data-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Page Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.page-header h2 {
+    margin: 0;
+}
+
+/* Erfolgs-/Fehlermeldungen */
+.alert {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+/* Formular-Aktionen */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+/* Responsive Tabellen */
+@media (max-width: 768px) {
+    .data-table {
+        font-size: 0.9rem;
+    }
+    
+    .data-table th,
+    .data-table td {
+        padding: 0.5rem;
+    }
+    
+    .btn-sm {
+        display: block;
+        margin-bottom: 0.25rem;
+        text-align: center;
+    }
+}
+/* Laborwerte spezifische Styles */
+.labor-parameter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.parameter-group {
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background-color: #fafafa;
+    transition: background-color 0.3s;
+}
+
+.parameter-group:hover {
+    background-color: #f0f0f0;
+}
+
+.parameter-group label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.laborwert-group {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background-color: #fafafa;
+}
+
+.laborwert-group h4 {
+    margin-top: 0;
+    color: var(--primary);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+}
+
+.data-table.compact th,
+.data-table.compact td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.form-inline {
+    display: flex;
+    gap: 1rem;
+    align-items: end;
+}
+
+.form-inline .form-group {
+    margin-bottom: 0;
+}
+
+.form-text {
+    color: #666;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+/* Responsive Anpassungen */
+@media (max-width: 768px) {
+    .labor-parameter-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-inline {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+/* CSV Upload spezifische Styles */
+.upload-info {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--primary);
+}
+
+.upload-info ul {
+    margin: 0.5rem 0;
+    padding-left: 1.5rem;
+}
+
+.upload-info code {
+    background-color: #e9ecef;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-family: monospace;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: var(--primary);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.status-valid {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-unknown {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+}
+
+/* File Input Styling */
+input[type="file"] {
+    padding: 0.5rem;
+    border: 2px dashed #dee2e6;
+    border-radius: 4px;
+    background-color: #f8f9fa;
+}
+
+input[type="file"]:hover {
+    border-color: var(--primary);
+    background-color: #e9ecef;
+}
+
+/* Checkbox Styling */
+input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+/* Messtechniker spezifische Styles */
+.role-badge {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    background-color: #e9ecef;
+    color: #495057;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+}
+
+.empty-state p {
+    margin-bottom: 1rem;
+}
+
+/* E-Mail Links */
+a[href^="mailto:"] {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a[href^="mailto:"]:hover {
+    text-decoration: underline;
+}
+
+/* Telefon Input */
+input[type="tel"] {
+    font-family: inherit;
+}
+
+/* Responsive Anpassungen für Messtechniker-Tabelle */
+@media (max-width: 768px) {
+    .data-table th:nth-child(3),
+    .data-table td:nth-child(3),
+    .data-table th:nth-child(4),
+    .data-table td:nth-child(4) {
+        display: none;
+    }
+}
+/* ===== DASHBOARD STYLES ===== */
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+/* ZAS Kachel spezifische Styles */
+.dashboard-grid .zas-kachel {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-left: 4px solid var(--primary);
+}
+
+.dashboard-grid .zas-logo {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.dashboard-grid .zas-logo img {
+    max-width: 150px;
+    max-height: 80px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.dashboard-grid .zas-info {
+    margin-bottom: 1rem;
+}
+
+.dashboard-grid .zas-name {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.dashboard-grid .zas-adresse {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.dashboard-grid .zas-kontakt {
+    line-height: 1.6;
+}
+
+.dashboard-grid .contact-item {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.dashboard-grid .email-link {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.dashboard-grid .email-link:hover {
+    text-decoration: underline;
+}
+
+.dashboard-grid .zas-actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+/* Messungs-Daten Styles */
+.dashboard-grid .messungs-daten {
+    background-color: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 4px;
+    margin: 0.75rem 0;
+    border-left: 3px solid var(--primary);
+}
+
+.dashboard-grid .messungs-daten p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+/* Zahl-Anzeige für Statistiken */
+.dashboard-grid .zahl {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--primary);
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+/* Responsive Anpassungen für Dashboard */
+@media (max-width: 1024px) {
+    .dashboard-grid .zas-kachel {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .dashboard-grid .zas-logo img {
+        max-width: 120px;
+        max-height: 60px;
+    }
+    
+    .dashboard-grid .zahl {
+        font-size: 2rem;
+    }
+    
+    .dashboard-grid .messungs-daten {
+        padding: 0.5rem;
+    }
+}
+/* ===== DASHBOARD STYLES ===== */
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+/* ZAS Kachel spezifische Styles */
+.dashboard-grid .zas-kachel {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-left: 4px solid var(--primary);
+}
+
+.dashboard-grid .zas-logo {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.dashboard-grid .zas-logo img {
+    max-width: 150px;
+    max-height: 80px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.dashboard-grid .zas-info {
+    margin-bottom: 1rem;
+}
+
+.dashboard-grid .zas-name {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.dashboard-grid .zas-adresse {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.dashboard-grid .zas-kontakt {
+    line-height: 1.6;
+}
+
+.dashboard-grid .contact-item {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.dashboard-grid .email-link {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.dashboard-grid .email-link:hover {
+    text-decoration: underline;
+}
+
+.dashboard-grid .zas-actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+/* Messungs-Daten Styles */
+.dashboard-grid .messungs-daten {
+    background-color: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 4px;
+    margin: 0.75rem 0;
+    border-left: 3px solid var(--primary);
+}
+
+.dashboard-grid .messungs-daten p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+/* Zahl-Anzeige für Statistiken */
+.dashboard-grid .zahl {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--primary);
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+/* Responsive Anpassungen für Dashboard */
+@media (max-width: 1024px) {
+    .dashboard-grid .zas-kachel {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .dashboard-grid .zas-logo img {
+        max-width: 120px;
+        max-height: 60px;
+    }
+    
+    .dashboard-grid .zahl {
+        font-size: 2rem;
+    }
+    
+    .dashboard-grid .messungs-daten {
+        padding: 0.5rem;
+    }
+}
+/* Labor-Datensatz Styles */
+.labor-parameter-table {
+    margin: 1.5rem 0;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.labor-parameter-table h4 {
+    background-color: #f8f9fa;
+    padding: 0.75rem 1rem;
+    margin: 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 1rem;
+}
+
+.labor-parameter-table .data-table {
+    margin: 0;
+    border: none;
+}
+
+.labor-parameter-table .data-table th,
+.labor-parameter-table .data-table td {
+    padding: 0.5rem 0.75rem;
+}
+
+.labor-parameter-table .input-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.9rem;
+    height: auto;
+}
+
+.labor-datensatz {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: #fafafa;
+}
+
+.labor-datensatz:last-child {
+    margin-bottom: 0;
+}
+
+.datensatz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.datensatz-header h4 {
+    margin: 0;
+    color: var(--primary);
+}
+
+.datensatz-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.parameter-werte {
+    margin: 0.75rem 0;
+}
+
+.parameter-werte .data-table {
+    background-color: white;
+}
+
+/* Formular Toggle */
+#labor-form {
+    transition: all 0.3s ease;
+}
+
+/* Responsive Anpassungen */
+@media (max-width: 768px) {
+    .datensatz-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .datensatz-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .labor-parameter-table {
+        font-size: 0.9rem;
+    }
+    
+    .labor-parameter-table .data-table th,
+    .labor-parameter-table .data-table td {
+        padding: 0.4rem 0.5rem;
+    }
+}
+
+/* Labor-Datensatz Styles */
+.labor-parameter-table {
+    margin: 1.5rem 0;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.labor-parameter-table h4 {
+    background-color: #f8f9fa;
+    padding: 0.75rem 1rem;
+    margin: 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 1rem;
+}
+
+.labor-parameter-table .data-table {
+    margin: 0;
+    border: none;
+}
+
+.labor-parameter-table .data-table th,
+.labor-parameter-table .data-table td {
+    padding: 0.5rem 0.75rem;
+}
+
+.labor-parameter-table .input-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.9rem;
+    height: auto;
+}
+
+.labor-datensatz {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: #fafafa;
+}
+
+.labor-datensatz:last-child {
+    margin-bottom: 0;
+}
+
+.datensatz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.datensatz-header h4 {
+    margin: 0;
+    color: var(--primary);
+}
+
+.datensatz-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.parameter-werte {
+    margin: 0.75rem 0;
+}
+
+.parameter-werte .data-table {
+    background-color: white;
+}
+
+.erstellt-am {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #666;
+    text-align: right;
+}
+
+/* Formular Toggle */
+#labor-form {
+    transition: all 0.3s ease;
+}
+
+/* Responsive Anpassungen */
+@media (max-width: 768px) {
+    .datensatz-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .datensatz-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .labor-parameter-table {
+        font-size: 0.9rem;
+    }
+    
+    .labor-parameter-table .data-table th,
+    .labor-parameter-table .data-table td {
+        padding: 0.4rem 0.5rem;
+    }
+}
+/* Messprotokoll Styles */
+.protokoll-kopf {
+    background: #f8f9fa;
+    border-left: 4px solid #007bff;
+}
+
+.protokoll-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.protokoll-logo {
+    flex: 0 0 200px;
+}
+
+.protokoll-meta {
+    flex: 1;
+    margin-left: 2rem;
+}
+
+.protokoll-meta-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.protokoll-meta-table td {
+    padding: 4px 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.protokoll-meta-table td:first-child {
+    font-weight: bold;
+    width: 120px;
+}
+
+.protokoll-kunden-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.protokoll-kunden-table td {
+    padding: 6px 12px;
+    vertical-align: top;
+    border-bottom: 1px solid #eee;
+}
+
+.protokoll-kunden-table td:first-child {
+    font-weight: bold;
+    width: 100px;
+}
+
+.protokoll-betreff {
+    color: #2c3e50;
+    text-align: center;
+    margin: 0;
+    padding: 1rem 0;
+    border-bottom: 2px solid #3498db;
+}
+
+/* Druck-Styles für Protokoll */
+@media print {
+    .page-header,
+    .alert,
+    .btn {
+        display: none !important;
+    }
+    
+    .kachel {
+        border: none !important;
+        box-shadow: none !important;
+        margin-bottom: 1rem !important;
+        page-break-inside: avoid;
+    }
+    
+    .protokoll-kopf {
+        background: white !important;
+        border-left: 4px solid #000 !important;
+    }
+}
+/* Button Styles für Header-Actions */
+.header-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+/* Status Badges */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-open {
+    background: #e3f2fd;
+    color: #1976d2;
+    border: 1px solid #1976d2;
+}
+
+.status-completed {
+    background: #e8f5e8;
+    color: #2e7d32;
+    border: 1px solid #2e7d32;
+}
+
+.status-in-progress {
+    background: #fff3e0;
+    color: #ef6c00;
+    border: 1px solid #ef6c00;
+}
+/* Messreihen Table Styles */
+.table-actions {
+    min-width: 280px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.badge-success {
+    background: #28a745;
+    color: white;
+}
+
+.badge-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-sm {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    .table-actions {
+        min-width: auto;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        gap: 3px;
+    }
+    
+    .action-buttons .btn-sm {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* Messprotokoll Erweiterungen */
+.temperatur-statistik,
+.laborwerte-uebersicht {
+    margin-top: 1rem;
+}
+
+.grenzwert-statistik {
+    border-left: 4px solid #007bff;
+}
+
+.badge-warning {
+    background: #ffc107;
+    color: #212529;
+}
+
+/* Druckoptimierungen für Protokoll */
+@media print {
+    .alert {
+        display: none !important;
+    }
+    
+    .grenzwert-statistik {
+        background: white !important;
+        border: 1px solid #ccc !important;
+    }
+}
+/* Messprotokoll Erweiterungen */
+.temperatur-statistik,
+.laborwerte-uebersicht {
+    margin-top: 1rem;
+}
+
+.grenzwert-statistik {
+    border-left: 4px solid #007bff;
+}
+
+.badge-warning {
+    background: #ffc107;
+    color: #212529;
+}
+
+/* Druckoptimierungen für Protokoll */
+@media print {
+    .alert {
+        display: none !important;
+    }
+    
+    .grenzwert-statistik {
+        background: white !important;
+        border: 1px solid #ccc !important;
+    }
+}
+/* Heatmap Styles */
+.heatmap-container {
+    margin-top: 1rem;
+}
+
+.heatmap-legend {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+.legend-scale {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.legend-gradient {
+    flex: 1;
+    height: 20px;
+    background: linear-gradient(90deg, #0066cc, #00cc00, #ffff00, #ff0000);
+    margin: 0 10px;
+    border-radius: 3px;
+}
+
+.legend-label {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.legend-markers {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    color: #666;
+}
+
+.heatmap-table-container {
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+.heatmap-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.7rem;
+}
+
+.heatmap-table th, .heatmap-table td {
+    border: 1px solid #ddd;
+    padding: 2px;
+    text-align: center;
+    min-width: 30px;
+    height: 30px;
+}
+
+.heatmap-table th {
+    background: #f5f5f5;
+    font-weight: bold;
+}
+
+.heatmap-day {
+    font-weight: bold;
+    background: #e9ecef !important;
+    min-width: 80px !important;
+}
+
+.heatmap-cell {
+    position: relative;
+    cursor: help;
+    color: #333;
+    font-weight: bold;
+}
+
+.heatmap-cell:hover {
+    transform: scale(1.1);
+    z-index: 10;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+/* Druckoptimierungen */
+@media print {
+    .heatmap-cell:hover {
+        transform: none;
+        box-shadow: none;
+    }
+    
+    .heatmap-table {
+        font-size: 0.6rem;
+    }
+    
+    .heatmap-table th, .heatmap-table td {
+        min-width: 25px;
+        height: 25px;
+    }
+}
+/* Minutengenaue Heatmap Styles (1440 Minuten) */
+:root {
+    --minute-pixel-width: 2px;
+}
+
+.minute-heatmap-controls {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 5px;
+    flex-wrap: wrap;
+}
+
+.minute-heatmap-controls label {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.minute-heatmap-controls select {
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.minute-heatmap-wrapper {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    overflow: hidden;
+}
+
+.minute-heatmap-scroll-container {
+    overflow: auto;
+    max-height: 600px;
+}
+
+.minute-time-labels {
+    display: grid;
+    grid-template-columns: 120px repeat(1440, var(--minute-pixel-width));
+    gap: 1px;
+    background: #f0f0f0;
+    padding: 5px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: white;
+    border-bottom: 2px solid #ccc;
+}
+
+.day-label-spacer {
+    grid-column: 1;
+    background: #e9ecef;
+    padding: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.hour-label {
+    background: #e9ecef;
+    padding: 2px;
+    font-size: 0.7rem;
+    text-align: center;
+    font-weight: bold;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.minute-heatmap {
+    display: grid;
+    grid-template-columns: 120px repeat(1440, var(--minute-pixel-width));
+    gap: 1px;
+    background: #f0f0f0;
+    padding: 5px;
+    transform-origin: 0 0;
+    transition: transform 0.3s ease;
+}
+
+.minute-heatmap-row {
+    display: contents;
+}
+
+.day-label {
+    grid-column: 1;
+    background: #e9ecef;
+    padding: 8px 5px;
+    font-weight: bold;
+    text-align: center;
+    position: sticky;
+    left: 0;
+    z-index: 10;
+    border-right: 2px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 30px;
+}
+
+.minute-cells-container {
+    grid-column: 2 / span 1440;
+    display: grid;
+    grid-template-columns: repeat(1440, var(--minute-pixel-width));
+    gap: 1px;
+}
+
+.minute-pixel {
+    width: var(--minute-pixel-width);
+    height: 30px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.minute-pixel:hover {
+    transform: scale(1.5);
+    z-index: 15;
+    box-shadow: 0 0 3px rgba(0,0,0,0.8);
+}
+
+.minute-pixel[data-temp="null"] {
+    cursor: default;
+    background: #f8f9fa !important;
+}
+
+.minute-pixel[data-temp="null"]:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.heatmap-info {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    background: #e3f2fd;
+    border-radius: 3px;
+    border-left: 4px solid #2196f3;
+}
+
+/* Scrollbar Styling */
+.minute-heatmap-scroll-container::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.minute-heatmap-scroll-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 6px;
+}
+
+.minute-heatmap-scroll-container::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 6px;
+}
+
+.minute-heatmap-scroll-container::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Druckoptimierungen */
+@media print {
+    .minute-heatmap-controls {
+        display: none;
+    }
+    
+    .minute-heatmap-scroll-container {
+        max-height: none;
+        overflow: visible;
+    }
+    
+    .minute-heatmap {
+        transform: none !important;
+    }
+    
+    :root {
+        --minute-pixel-width: 1px;
+    }
+    
+    .minute-pixel {
+        height: 20px;
+    }
+    
+    .day-label {
+        min-height: 20px;
+        padding: 4px 2px;
+        font-size: 0.8rem;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    :root {
+        --minute-pixel-width: 1px;
+    }
+    
+    .minute-pixel {
+        height: 25px;
+    }
+    
+    .day-label {
+        font-size: 0.8rem;
+        padding: 6px 3px;
+    }
+}
+
+@media (max-width: 768px) {
+    .minute-heatmap-controls {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .minute-heatmap-scroll-container {
+        max-height: 400px;
+    }
+    
+    .minute-pixel {
+        height: 20px;
+    }
+    
+    .day-label {
+        font-size: 0.7rem;
+        padding: 4px 2px;
+    }
+    
+    .hour-label {
+        font-size: 0.6rem;
+        padding: 1px;
+    }
+}
+/* Heatmap Styles */
+.heatmap-container {
+    margin-top: 1rem;
+}
+
+.heatmap-legend {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+.legend-scale {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.legend-gradient {
+    flex: 1;
+    height: 20px;
+    background: linear-gradient(90deg, #0066cc, #00cc00, #ffff00, #ff0000);
+    margin: 0 10px;
+    border-radius: 3px;
+}
+
+.legend-label {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.legend-markers {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    color: #666;
+}
+
+.heatmap-table-container {
+    overflow-x: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+}
+
+.heatmap-table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 1500px;
+}
+
+.heatmap-table th, .heatmap-table td {
+    border: 1px solid #e0e0e0;
+    padding: 0;
+    text-align: center;
+}
+
+.heatmap-day-header {
+    background: #f5f5f5;
+    font-weight: bold;
+    padding: 8px;
+    min-width: 100px;
+    position: sticky;
+    left: 0;
+    z-index: 10;
+}
+
+.hour-header {
+    background: #e9ecef;
+    font-weight: bold;
+    padding: 4px;
+    font-size: 0.7rem;
+    color: #495057;
+}
+
+.heatmap-day {
+    background: #f8f9fa;
+    font-weight: bold;
+    padding: 8px;
+    position: sticky;
+    left: 0;
+    z-index: 5;
+    border-right: 2px solid #dee2e6;
+}
+
+.heatmap-minute-cell {
+    width: 1px;
+    height: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.heatmap-minute-cell:hover {
+    transform: scale(1.3);
+    z-index: 15;
+    box-shadow: 0 0 5px rgba(0,0,0,0.7);
+    border: 1px solid #333;
+}
+
+.heatmap-minute-cell[data-temp="null"] {
+    cursor: default;
+    background: #f8f9fa !important;
+}
+
+.heatmap-minute-cell[data-temp="null"]:hover {
+    transform: none;
+    box-shadow: none;
+    border: 1px solid #e0e0e0;
+}
+
+.heatmap-info {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    background: #e3f2fd;
+    border-radius: 3px;
+    border-left: 4px solid #2196f3;
+}
+
+/* Scrollbar Styling */
+.heatmap-table-container::-webkit-scrollbar {
+    height: 12px;
+}
+
+.heatmap-table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 6px;
+}
+
+.heatmap-table-container::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 6px;
+}
+
+.heatmap-table-container::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Druckoptimierungen */
+@media print {
+    .heatmap-table-container {
+        overflow: visible;
+        border: none;
+    }
+    
+    .heatmap-table {
+        min-width: auto;
+        transform: scale(0.8);
+        transform-origin: 0 0;
+    }
+    
+    .heatmap-minute-cell {
+        height: 15px;
+    }
+    
+    .heatmap-day-header,
+    .heatmap-day {
+        min-width: 80px;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .heatmap-table {
+        min-width: 1200px;
+    }
+    
+    .heatmap-minute-cell {
+        height: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .heatmap-table-container {
+        max-height: 400px;
+    }
+    
+    .heatmap-table {
+        min-width: 1000px;
+    }
+    
+    .heatmap-minute-cell {
+        height: 15px;
+    }
+    
+    .heatmap-day-header,
+    .heatmap-day {
+        min-width: 70px;
+        font-size: 0.8rem;
+        padding: 4px;
+    }
+    
+    .hour-header {
+        font-size: 0.6rem;
+        padding: 2px;
+    }
+}
+/* Debug-Info Bereich */
+.debug-info {
+    border-left: 4px solid #17a2b8;
+    font-size: 0.9rem;
+}
+
+.debug-info p {
+    margin: 0.2rem 0;
+}
+
+/* Verbesserte Heatmap-Darstellung */
+.heatmap-table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 1500px;
+}
+
+.heatmap-day-header {
+    background: #2c3e50;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    min-width: 100px;
+    position: sticky;
+    left: 0;
+    z-index: 10;
+}
+
+.hour-header {
+    background: #34495e;
+    color: white;
+    font-weight: bold;
+    padding: 4px;
+    font-size: 0.7rem;
+    border-left: 1px solid #7f8c8d;
+    border-right: 1px solid #7f8c8d;
+}
+
+.heatmap-day {
+    background: #ecf0f1;
+    font-weight: bold;
+    padding: 8px;
+    position: sticky;
+    left: 0;
+    z-index: 5;
+    border-right: 2px solid #bdc3c7;
+}
+
+.heatmap-minute-cell {
+    width: 1px;
+    height: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    border: 1px solid transparent;
+}
+
+.heatmap-minute-cell:hover {
+    transform: scale(1.5);
+    z-index: 15;
+    box-shadow: 0 0 5px rgba(0,0,0,0.7);
+    border: 1px solid #2c3e50;
+}
+
+.heatmap-minute-cell[data-temp="null"] {
+    cursor: default;
+    background: repeating-linear-gradient(
+        45deg,
+        #f8f9fa,
+        #f8f9fa 2px,
+        #e9ecef 2px,
+        #e9ecef 4px
+    ) !important;
+}
+
+.heatmap-minute-cell[data-temp="null"]:hover {
+    transform: none;
+    box-shadow: none;
+    border: 1px solid transparent;
+}
+
+/* Labor-Verwaltung Styles */
+.labor-parameter-table {
+    margin: 1.5rem 0;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.labor-parameter-table h4 {
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.labor-datensatz {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #f8f9fa;
+}
+
+.labor-datensatz:nth-child(even) {
+    background: #ffffff;
+}
+
+.datensatz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.datensatz-header h4 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.datensatz-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.parameter-werte {
+    margin: 1rem 0;
+}
+
+.parameter-werte table {
+    width: 100%;
+    background: white;
+}
+
+.parameter-werte th {
+    background: #e9ecef;
+    font-weight: 600;
+}
+
+.erstellt-am {
+    margin-top: 0.75rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed #dee2e6;
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+/* Responsive Anpassungen */
+@media (max-width: 768px) {
+    .datensatz-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .datensatz-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .labor-parameter-table {
+        overflow-x: auto;
+    }
+    
+    .labor-parameter-table table {
+        min-width: 500px;
+    }
+}
